@@ -5,11 +5,9 @@
 
 <!-- badges: start -->
 
-[![Codecov test
-coverage](https://codecov.io/gh/vasseurbenoit/soilR/branch/main/graph/badge.svg)](https://app.codecov.io/gh/vasseurbenoit/soilR?branch=main)
-[![R-CMD-check](https://github.com/vasseurbenoit/soilR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/vasseurbenoit/soilR/actions/workflows/R-CMD-check.yaml)
-[![Codecov test
-coverage](https://codecov.io/gh/vasseurbenoit/soilR/graph/badge.svg)](https://app.codecov.io/gh/vasseurbenoit/soilR)
+[![pkgdown.yaml](https://github.com/vasseurbenoit/soilR/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/vasseurbenoit/soilR/actions/workflows/pkgdown.yaml)
+[![R-CMD-check.yaml](https://github.com/vasseurbenoit/soilR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/vasseurbenoit/soilR/actions/workflows/R-CMD-check.yaml)
+[![test-coverage.yaml](https://github.com/vasseurbenoit/soilR/actions/workflows/test-coverage.yaml/badge.svg)](https://github.com/vasseurbenoit/soilR/actions/workflows/test-coverage.yaml)
 <!-- badges: end -->
 
 The goal of soilR is to gather soil equations found in the literature.
