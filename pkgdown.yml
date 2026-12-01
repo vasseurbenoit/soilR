@@ -1,0 +1,9 @@
+pandoc: 3.8.3
+pkgdown: 2.2.1
+pkgdown_sha: ~
+articles:
+  texture_triangle: texture_triangle.html
+last_built: 2026-12-01T12:24Z
+urls:
+  reference: https://vasseurbenoit.github.io/soilR/reference
+  article: https://vasseurbenoit.github.io/soilR/articles
