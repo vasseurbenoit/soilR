@@ -8,6 +8,8 @@
 [![Codecov test
 coverage](https://codecov.io/gh/vasseurbenoit/soilR/branch/main/graph/badge.svg)](https://app.codecov.io/gh/vasseurbenoit/soilR?branch=main)
 [![R-CMD-check](https://github.com/vasseurbenoit/soilR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/vasseurbenoit/soilR/actions/workflows/R-CMD-check.yaml)
+[![Codecov test
+coverage](https://codecov.io/gh/vasseurbenoit/soilR/graph/badge.svg)](https://app.codecov.io/gh/vasseurbenoit/soilR)
 <!-- badges: end -->
 
 The goal of soilR is to gather soil equations found in the literature.
